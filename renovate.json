@@ -71,6 +71,11 @@
       "description": "All major updates require exception handling",
       "matchUpdateTypes": ["major"],
       "automerge": false
+    },
+    {
+      "description": "Security-only tier (PAT-448): no routine version updates. Dependabot security updates own vulnerability fixes, so Renovate opens no PRs here.",
+      "matchPackageNames": ["*"],
+      "enabled": false
     }
   ]
 }
