@@ -7,7 +7,7 @@ Inspect what Google's favicon services serve and cache for a set of domains, and
 
 ## Quick start
 
-Requires Node.js 22+.
+Requires the Node.js version in `.nvmrc` or newer.
 
 ```bash
 git clone https://github.com/pdugan20/favicon-inspector.git
